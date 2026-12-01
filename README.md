@@ -1,26 +1,27 @@
-# 💫 About Me:
+<div align="center">
 
-Hello! I'm **Ayush Patel**, a Data Engineer, Data Science, AI/ML and Full Stack Developer based in Indore, Madhya Pradesh.
+![Ayush Patel Banner](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0F172A&height=180&section=header&text=Ayush%20Patel&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Indore,%20Madhya%20Pradesh,%20India&descAlignY=60&descSize=16)
 
-🚀 I transform raw, unstructured data into production-grade **Medallion lakehouses (Bronze, Silver, Gold)**, **analytical dashboards**, and **responsive web apps**.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=520&lines=Data+Engineer+%7C+AI%2FML+%7C+Full+Stack)](https://ayush-dev-portfolio-psi.vercel.app/)
 
-🛠️ I work with **PySpark jobs on Databricks**, **Airflow ETL DAGs in Docker**, and **React / Next.js** interfaces.
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-dev-portfolio-psi.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushpatel52)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelayush9770@gmail.com)
 
-🔭 Currently building **FlashFix**, an AI-powered doorstep appliance repair platform (**Expo, Supabase, Gemini, Next.js**).
+</div>
 
-🎓 **B.Tech in Computer Science & Engineering**, JNCT Rewa (RGPV), 2022–2026, **CGPA 7.05/10**.
+---
 
-💼 **Intern - AIML & Data Science** at **Ypsilon IT Solutions** (Aug 2025 – Feb 2026).
+# 💫 About Me
 
-🌱 Currently exploring: **Deep Learning, LLMs, RAG, AI Agents**.
+Hello! I'm **Ayush Patel**, a **Data Engineer, Data Science, AI/ML & Full Stack Developer** based in Indore, Madhya Pradesh — crafting resilient Medallion lakehouses, predictive ML systems, and modern web applications.
 
-💡 **Build with purpose. Learn continuously. Create technology that matters.**
-
-## 🌐 Socials:
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-dev-portfolio-psi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushpatel52)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelayush9770@gmail.com)
+- 🚀 Transforming raw data into **Medallion lakehouses (Bronze, Silver, Gold)**, **analytical dashboards**, and **responsive web apps**.
+- 🛠️ Working with **PySpark on Databricks**, **Airflow ETL DAGs in Docker**, and **React / Next.js** interfaces.
+- 🔭 Currently building **FlashFix**, an AI-powered doorstep appliance repair platform (**Expo, Supabase, Gemini, Next.js**).
+- 🎓 **B.Tech in CSE**, JNCT Rewa (RGPV), 2022–2026 | **CGPA: 7.05/10**
+- 💼 **Intern – AIML & Data Science** at **Ypsilon IT Solutions** *(Aug 2025 – Feb 2026)*
+- 🌱 Exploring: **Deep Learning, LLMs, RAG, AI Agents**
 
 ---
 
@@ -32,7 +33,7 @@ Hello! I'm **Ayush Patel**, a Data Engineer, Data Science, AI/ML and Full Stack 
 
 ---
 
-# 💻 Tech Stack:
+# 💻 Tech Stack
 
 ### 👨‍💻 Programming
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -56,8 +57,6 @@ Hello! I'm **Ayush Patel**, a Data Engineer, Data Science, AI/ML and Full Stack 
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Data Science:** Data Cleaning • Exploratory Data Analysis • Predictive Modeling • Machine Learning
-
 ### 🌐 Web & Mobile
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -67,8 +66,6 @@ Hello! I'm **Ayush Patel**, a Data Engineer, Data Science, AI/ML and Full Stack 
 ### 🤖 AI
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-**AI:** Machine Learning • Generative AI • Currently exploring: Deep Learning, LLMs, RAG, AI Agents
-
 ### ☁️ Cloud, Backend & Tools
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -77,66 +74,53 @@ Hello! I'm **Ayush Patel**, a Data Engineer, Data Science, AI/ML and Full Stack 
 
 ---
 
-# 🚀 Featured Projects:
+# 🚀 Featured Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| Fraud Detection Data Lakehouse Pipeline | Enterprise-grade Medallion Architecture (Bronze, Silver, Gold) processing transaction streams with Delta Lake ACID guarantees and Structured Streaming | PySpark, Databricks, Delta Lake, SQL |
-| E-Commerce Cloud ETL & Analytics Engine | End-to-end automated ETL pipeline collecting multi-channel e-commerce events using containerized Apache Airflow DAGs into Snowflake dimensional models | Python, Snowflake, Apache Airflow, Docker |
-| AIML Predictive Analytics & BI Intelligence | Exploratory data analysis scripts, outlier detection automation and predictive Scikit-Learn classifiers with interactive Power BI dashboards | Python, Scikit-Learn, Pandas, Power BI |
-| [Interactive Developer Portfolio](https://ayush-dev-portfolio-psi.vercel.app/) | Dark-themed developer portfolio with typewriter hero, Matter.js physics tech spheres and responsive glassmorphism | React, Vite, Tailwind CSS, Framer Motion |
-| [FlashFix](https://github.com/AyushPatel9165/fixora) | AI-powered doorstep appliance repair platform | Expo, Supabase, Gemini, Next.js |
+| Project | What it is | Stack | Repo | Live Demo |
+|---|---|---|---|---|
+| **Weather-Temperature-Prediction** | Next-day temperature forecasting using MLP, 1D CNN & LSTM with leakage-free chronological pipeline | Python, TensorFlow, Keras, Scikit-Learn | [GitHub](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) | — |
+| **FlashFix** | AI-powered doorstep appliance repair platform | Expo, Supabase, Gemini, Next.js | [GitHub](https://github.com/AyushPatel9165/fixora) | — |
+| **Interactive Developer Portfolio** | Dark-themed portfolio with typewriter hero, Matter.js physics spheres & glassmorphism | React, Vite, Tailwind CSS, Framer Motion | — | [Live Demo](https://ayush-dev-portfolio-psi.vercel.app/) |
+| **Fraud Detection Data Lakehouse Pipeline** | Medallion Architecture (Bronze, Silver, Gold) processing streams with Delta Lake ACID & Structured Streaming | PySpark, Databricks, Delta Lake, SQL | — | — |
+| **E-Commerce Cloud ETL & Analytics Engine** | Automated ETL pipeline ingesting multi-channel events via Dockerized Airflow DAGs into Snowflake | Python, Snowflake, Apache Airflow, Docker | — | — |
+| **AIML Predictive Analytics & BI Intelligence** | Automated EDA, outlier detection, Scikit-Learn classifiers & interactive Power BI dashboards | Python, Scikit-Learn, Pandas, Power BI | — | — |
 
 ---
 
-# 💼 Experience:
+# 💼 Experience
 
-**Intern - AIML & Data Science** — Ypsilon IT Solutions Pvt. Ltd., Indore, MP *(Aug 2025 – Feb 2026)*
-
+**Intern – AIML & Data Science** | Ypsilon IT Solutions Pvt. Ltd., Indore, MP *(Aug 2025 – Feb 2026)*
 - Architected end-to-end data preprocessing and ML pipelines on real-world business datasets.
-- Used Python, NumPy, Pandas, Matplotlib, Seaborn and MySQL for EDA and trend correlation.
-- Built visual reporting dashboards and predictive narratives in Power BI for stakeholders.
-- Collaborated in Agile sprints with cross-functional teams to integrate data models with backend APIs.
-
-**Key Results:** 89% Model Precision • Automated EDA Scripts • Executive Power BI Dashboards • Agile Sprint Delivery
+- Performed EDA and trend correlation using Python, NumPy, Pandas, Matplotlib, Seaborn, and MySQL.
+- Built Power BI reporting dashboards and integrated ML models with backend APIs in Agile sprints.
 
 ---
 
-# 🎓 Education:
+# 🎓 Education & 📜 Certifications
 
-| Degree | Institution | Year | Score |
+| Degree / Certification | Institution / Issuer | Year | Score / Focus |
 |---|---|---|---|
-| B.Tech in Computer Science & Engineering | JNCT, Rewa (RGPV, Bhopal) | 2022–2026 | CGPA 7.05/10 |
-| Higher Secondary (12th PCM) | MP Board | 2022 | 66.0% |
-| Secondary School (10th) | MP Board | 2020 | 75.0% |
+| **B.Tech in Computer Science & Engineering** | JNCT, Rewa (RGPV, Bhopal) | 2022–2026 | CGPA 7.05/10 |
+| **Databricks Lakehouse Fundamentals** | Databricks | 2026 | Lakehouse Architecture |
+| **Snowflake Data Warehouse Training** | Snowflake | 2026 | Cloud Data Warehousing |
+| **AIML & Data Science Course Certificate** | Universal Informatics | 2025 | ML & Data Science |
+| **AIML & Data Science Internship Certificate** | Ypsilon IT Solutions | 2025 | Applied ML & BI |
+| **Python & SQL for Data Engineering** | Technical Training | 2025 | Data Engineering |
 
 ---
 
-# 📜 Certifications:
+# 🏆 Achievements
 
-| Certification | Issued By | Year |
-|---|---|---|
-| Databricks Lakehouse Fundamentals | Databricks | 2026 |
-| Snowflake Data Warehouse Training | Snowflake | 2026 |
-| AIML & Data Science Course Certificate | Universal Informatics | 2025 |
-| AIML & Data Science Internship Certificate | Ypsilon IT Solutions | 2025 |
-| Python & SQL for Data Engineering | Technical Training | 2025 |
-
----
-
-# 🏆 Achievements:
-
-- 🔧 15+ Data Pipelines Built
-- 🧠 20+ Algorithms & Models
-- 📜 5+ Verified Certificates
-- 💼 1+ Industry Internship
-- ⚙️ 99.9% Pipeline Reliability
+- 🎯 **89% Model Precision** achieved on real-world business datasets during AIML & Data Science internship
+- 🚀 **6 End-to-End Projects** built across Data Engineering, AI/ML, and Full Stack Development
+- 💼 **1 Industry Internship** completed in AIML & Data Science *(Ypsilon IT Solutions, Aug 2025 – Feb 2026)*
+- 📜 **5 Verified Certifications** across Databricks, Snowflake, AIML, and Data Engineering
 
 ---
 
 # 🧭 AI Learning Roadmap: Transitioning from ML to AI
 
-With a foundation in Machine Learning, I'm expanding into the broader field of Artificial Intelligence: deep neural architectures, language modeling, generative systems and autonomous agents. This is the roadmap I'm following.
+With a foundation in Machine Learning, I'm expanding into deep neural architectures, language modeling, generative systems, and autonomous agents.
 
 <details>
 <summary><b>1️⃣ Deep Learning & Neural Networks</b></summary>
@@ -179,24 +163,34 @@ With a foundation in Machine Learning, I'm expanding into the broader field of A
 
 ---
 
-# 📊 GitHub Stats:
+# 📊 GitHub Stats
 
-[![](https://github-readme-stats.vercel.app/api?username=AyushPatel9165&theme=radical&hide_border=false&include_all_commits=true&count_private=true)](https://github.com/AyushPatel9165)
+<div align="center">
 
-[![](https://nirzak-streak-stats.vercel.app/?user=AyushPatel9165&theme=radical&hide_border=false)](https://github.com/AyushPatel9165)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyushPatel9165&theme=radical&hide_border=false&include_all_commits=true&count_private=true)](https://github.com/AyushPatel9165)
+[![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=AyushPatel9165&theme=radical&hide_border=false)](https://github.com/AyushPatel9165)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushPatel9165&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)](https://github.com/AyushPatel9165)
 
-[![](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushPatel9165&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)](https://github.com/AyushPatel9165)
+![Contribution Snake](https://raw.githubusercontent.com/AyushPatel9165/AyushPatel9165/output/github-contribution-grid-snake-dark.svg)
+
+</div>
 
 ---
 
-# 🤝 Let's Connect:
+# 🤝 Let's Connect
 
-Have a data engineering challenge, an AI/ML project, or a full-time opportunity? Let's build something impactful together.
+**Open to work:** Actively seeking **Data Engineering, AI/ML, and Full Stack Developer** roles and internships.
 
-[![](https://img.shields.io/badge/🚀_Visit_My_Portfolio-Ayush_Patel-7C3AED?style=for-the-badge)](https://ayush-dev-portfolio-psi.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ayush-dev-portfolio-psi.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushpatel52)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patelayush9770@gmail.com)
 
 **Build with purpose. Learn continuously. Create technology that matters.**
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=AyushPatel9165&icon=0&color=0)](https://visitcount.itsvg.in)
+<div align="center">
+
+[![Visitor Count](https://visitcount.itsvg.in/api?id=AyushPatel9165&icon=0&color=0)](https://visitcount.itsvg.in)
+
+</div>
