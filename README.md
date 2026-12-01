@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Hello! I'm **Ayush Patel**, a **Data Engineer, AI/ML and Full Stack Developer** passionate about building data pipelines, intelligent applications and modern web and mobile products.
+Hello! I'm **Ayush Patel**, a **Data Engineer, Data Science, AI/ML and Full Stack Developer** passionate about building data pipelines, intelligent applications and modern web and mobile products.
 
 🚀 I enjoy turning ideas into working software, from **AI-powered apps** to **data pipelines** and **full-stack platforms**.
 
@@ -48,11 +48,19 @@ Hello! I'm **Ayush Patel**, a **Data Engineer, AI/ML and Full Stack Developer** 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
+### 📈 Data Science
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Data Science:** Data Cleaning • Exploratory Data Analysis • Predictive Modeling • Machine Learning
+
 ### 🤖 AI & Machine Learning
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**AI:** Machine Learning • Generative AI • Prompt Engineering • [PLACEHOLDER: add only what you really know]
+**AI:** Machine Learning • Generative AI • Prompt Engineering • Currently exploring: Deep Learning, LLMs, RAG, AI Agents
 
 ### ☁️ Cloud & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -74,6 +82,51 @@ Hello! I'm **Ayush Patel**, a **Data Engineer, AI/ML and Full Stack Developer** 
 | Project | What it is | Stack |
 |---|---|---|
 | [FlashFix](https://github.com/AyushPatel9165/fixora) | AI-powered doorstep appliance repair platform | Expo, Supabase, Gemini, Next.js |
+
+---
+
+# 🧭 AI Learning Roadmap: Transitioning from ML to AI
+
+With a foundation in Machine Learning, I'm expanding into the broader field of Artificial Intelligence: deep neural architectures, language modeling, generative systems and autonomous agents. This is the roadmap I'm following.
+
+<details>
+<summary><b>1️⃣ Deep Learning & Neural Networks</b></summary>
+
+- **Core Building Blocks:** Move beyond classical algorithms (random forests, SVMs) into multi-layer perceptrons, backpropagation and activation functions.
+- **Master Frameworks:** Learn PyTorch or TensorFlow to build, train and debug custom neural networks.
+- **Core Architectures:** CNNs for computer vision, RNNs / LSTMs for sequential data.
+</details>
+
+<details>
+<summary><b>2️⃣ NLP & Transformers</b></summary>
+
+- **Traditional vs. Modern NLP:** Text preprocessing, tokenization, word embeddings (Word2Vec, GloVe) and sequence-to-sequence models.
+- **Transformer Architecture:** Self-attention, encoder-decoder structures and parallel token processing.
+- **Large Language Models:** How foundation models are pre-trained, supervised fine-tuned and aligned with RLHF.
+</details>
+
+<details>
+<summary><b>3️⃣ Generative AI & Context Engineering</b></summary>
+
+- **Foundation Model APIs:** Integrate commercial and open-source model APIs (OpenAI, Anthropic, Google Gemini) into applications.
+- **RAG:** Connect vector databases (Pinecone, Chroma, FAISS) and retrievers to ground LLM outputs in external data.
+- **Fine-Tuning & PEFT:** Adapt open-weights models with LoRA and QLoRA for domain-specific tasks.
+</details>
+
+<details>
+<summary><b>4️⃣ AI Agents & Workflow Automation</b></summary>
+
+- **Agentic Frameworks:** Multi-step workflows with LangChain, LlamaIndex, LangGraph or CrewAI.
+- **Tool Use & Planning:** Systems where models break down goals, call external tools (APIs, databases, code interpreters) and keep state memory.
+</details>
+
+<details>
+<summary><b>5️⃣ Production, Deployment & Guardrails</b></summary>
+
+- **Model Serving & Optimization:** Deploy AI services with FastAPI, Docker, vLLM or edge runtimes (ONNX, TensorRT).
+- **Evaluation & Observability:** Monitor latency, token cost, drift and hallucinations with tools like Ragas or TruLens.
+- **Responsible & Safe AI:** Input/output guardrails, PII filtering, bias checks and content moderation.
+</details>
 
 ---
 
