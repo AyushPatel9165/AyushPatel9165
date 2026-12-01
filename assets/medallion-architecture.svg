@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Isometric Medallion Architecture Bronze to Silver to Gold animated diagram">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0E17"/>
+      <stop offset="100%" stop-color="#15182B"/>
+    </linearGradient>
+    <linearGradient id="bronzeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="silverTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="goldTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="320" rx="16" fill="url(#bgGrad)" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">
+    Medallion Lakehouse Architecture (Bronze → Silver → Gold)
+  </text>
+  <text x="450" y="54" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    PySpark • Databricks • Delta Lake • Apache Airflow • Snowflake
+  </text>
+
+  <!-- Flowing pipeline connectors -->
+  <path id="pipe1" d="M 245 160 C 295 160, 315 160, 355 160" stroke="#7C3AED" stroke-width="3" stroke-dasharray="6 6" fill="none">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <path id="pipe2" d="M 545 160 C 595 160, 615 160, 655 160" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 6" fill="none">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated data packets -->
+  <circle r="5" fill="#F59E0B" filter="url(#softGlow)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 245 160 C 295 160, 315 160, 355 160"/>
+  </circle>
+  <circle r="5" fill="#38BDF8" filter="url(#softGlow)">
+    <animateMotion dur="2.2s" begin="0.6s" repeatCount="indefinite" path="M 545 160 C 595 160, 615 160, 655 160"/>
+  </circle>
+
+  <!-- BRONZE (Isometric 3D block) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" repeatCount="indefinite"/>
+    <polygon points="150,95 235,130 150,165 65,130" fill="url(#bronzeTop)" stroke="#FBBF24" stroke-width="1"/>
+    <polygon points="65,130 150,165 150,210 65,175" fill="#78350F" stroke="#B45309" stroke-width="1"/>
+    <polygon points="235,130 150,165 150,210 235,175" fill="#451A03" stroke="#92400E" stroke-width="1"/>
+    <text x="150" y="135" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">BRONZE</text>
+    <text x="150" y="236" text-anchor="middle" fill="#FCD34D" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Raw Ingestion</text>
+    <text x="150" y="254" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Streams &amp; Multi-Channel Events</text>
+  </g>
+
+  <!-- SILVER (Isometric 3D block) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    <polygon points="450,95 535,130 450,165 365,130" fill="url(#silverTop)" stroke="#F1F5F9" stroke-width="1"/>
+    <polygon points="365,130 450,165 450,210 365,175" fill="#475569" stroke="#94A3B8" stroke-width="1"/>
+    <polygon points="535,130 450,165 450,210 535,175" fill="#334155" stroke="#64748B" stroke-width="1"/>
+    <text x="450" y="135" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">SILVER</text>
+    <text x="450" y="236" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Cleaned &amp; Validated</text>
+    <text x="450" y="254" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Delta Lake ACID • PySpark</text>
+  </g>
+
+  <!-- GOLD (Isometric 3D block) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    <polygon points="750,95 835,130 750,165 665,130" fill="url(#goldTop)" stroke="#FEF08A" stroke-width="1"/>
+    <polygon points="665,130 750,165 750,210 665,175" fill="#A16207" stroke="#EAB308" stroke-width="1"/>
+    <polygon points="835,130 750,165 750,210 835,175" fill="#713F12" stroke="#CA8A04" stroke-width="1"/>
+    <text x="750" y="135" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">GOLD</text>
+    <text x="750" y="236" text-anchor="middle" fill="#FDE047" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Analytics &amp; ML Ready</text>
+    <text x="750" y="254" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Snowflake • Power BI • ML Models</text>
+  </g>
+
+  <text x="450" y="295" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+    Illustration of the Medallion Lakehouse approach used across data engineering projects
+  </text>
+</svg>

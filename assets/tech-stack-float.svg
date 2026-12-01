@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Floating tech stack spheres">
+  <defs>
+    <linearGradient id="sphereBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0E17"/>
+      <stop offset="100%" stop-color="#131624"/>
+    </linearGradient>
+    <radialGradient id="orbPurple" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </radialGradient>
+    <radialGradient id="orbBlue" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </radialGradient>
+    <radialGradient id="orbSlate" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="190" rx="16" fill="url(#sphereBg)" stroke="#7C3AED" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.4s" repeatCount="indefinite"/>
+    <circle cx="95" cy="70" r="34" fill="url(#orbBlue)"/>
+    <text x="95" y="74" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Python</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,7; 0,0" dur="3.8s" repeatCount="indefinite"/>
+    <circle cx="195" cy="122" r="34" fill="url(#orbPurple)"/>
+    <text x="195" y="126" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">PySpark</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.1s" repeatCount="indefinite"/>
+    <circle cx="295" cy="68" r="38" fill="url(#orbSlate)" stroke="#7C3AED" stroke-width="1.5"/>
+    <text x="295" y="72" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Databricks</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="3.6s" repeatCount="indefinite"/>
+    <circle cx="400" cy="124" r="36" fill="url(#orbBlue)"/>
+    <text x="400" y="128" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Snowflake</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="4.3s" repeatCount="indefinite"/>
+    <circle cx="505" cy="68" r="35" fill="url(#orbPurple)"/>
+    <text x="505" y="72" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Airflow</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,7; 0,0" dur="3.5s" repeatCount="indefinite"/>
+    <circle cx="605" cy="124" r="34" fill="url(#orbSlate)" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="605" y="128" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">React</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.9s" repeatCount="indefinite"/>
+    <circle cx="705" cy="68" r="34" fill="url(#orbBlue)"/>
+    <text x="705" y="72" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Next.js</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="4.0s" repeatCount="indefinite"/>
+    <circle cx="805" cy="122" r="34" fill="url(#orbPurple)"/>
+    <text x="805" y="126" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Gemini</text>
+  </g>
+</svg>
