@@ -6,7 +6,7 @@ import requests
 
 GITHUB_USER = "AyushPatel9165"
 PROFILE_REPO = "AyushPatel9165"
-REQUIRED_TOPIC = "portfolio"
+EXCLUDED_TOPIC = "no-portfolio"
 MAX_PROJECTS = 8
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -30,12 +30,12 @@ def fetch_portfolio_repos(headers):
 
     filtered = []
     for repo in repos:
-        if repo.get("fork") or repo.get("archived"):
+        if repo.get("private") or repo.get("fork") or repo.get("archived"):
             continue
         if repo.get("name", "").lower() == PROFILE_REPO.lower():
             continue
         topics = [t.lower() for t in (repo.get("topics") or [])]
-        if REQUIRED_TOPIC.lower() not in topics:
+        if EXCLUDED_TOPIC in topics:
             continue
         filtered.append(repo)
 
@@ -52,7 +52,7 @@ def build_stack(repo):
     if repo.get("language"):
         items.append(repo["language"])
     for topic in repo.get("topics") or []:
-        if topic.lower() != REQUIRED_TOPIC.lower():
+        if topic.lower() != EXCLUDED_TOPIC:
             items.append(topic)
 
     seen = set()

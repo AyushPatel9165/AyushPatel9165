@@ -1,0 +1,23 @@
+name: Notify profile
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger profile README update
+        env:
+          PROFILE_PAT: ${{ secrets.PROFILE_PAT }}
+        run: |
+          if [ -z "$PROFILE_PAT" ]; then
+            exit 0
+          fi
+          curl -sS -f -X POST https://api.github.com/repos/AyushPatel9165/AyushPatel9165/dispatches \
+            -H "Authorization: Bearer $PROFILE_PAT" \
+            -H "Accept: application/vnd.github+json" \
+            -d '{"event_type":"repo-pushed"}'

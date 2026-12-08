@@ -1,33 +1,55 @@
 # Auto-Generated Architecture & README Setup
 
-This repository automatically syncs your `portfolio`-tagged GitHub repositories into `README.md` and generates animated SVG + Mermaid architecture diagrams under `generated/<repo>/`.
+This repository automatically syncs your public repositories into `README.md` (skipping forks, archived repos, this profile repo, and any repo with the `no-portfolio` topic) and generates animated SVG + Mermaid architecture diagrams under `generated/<repo>/`.
 
-## 1. Add the `ANTHROPIC_API_KEY` Secret
+## 1. Create a Fine-Grained PAT for `PROFILE_PAT`
 
-1. Open your `AyushPatel9165/AyushPatel9165` repository on GitHub.
-2. Go to **Settings → Secrets and variables → Actions**.
-3. Under **Repository secrets**, click **New repository secret**:
+1. On GitHub, open **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Set **Repository access** to **Only select repositories** and select **ONLY** `AyushPatel9165/AyushPatel9165`.
+3. Under **Permissions → Repository permissions**, set **Contents** to **Read and write** (required to trigger `repository_dispatch`).
+4. Generate and copy the token (never commit or print it).
+
+## 2. Add `PROFILE_PAT` to Project Repositories
+
+### Option A: Manual Setup
+1. Copy [`docs/notify-profile.yml`](notify-profile.yml) into `.github/workflows/notify-profile.yml` in a project repository.
+2. In that project repository, go to **Settings → Secrets and variables → Actions → New repository secret**:
+   - **Name:** `PROFILE_PAT`
+   - **Secret:** the fine-grained PAT created in Step 1.
+
+### Option B: Bulk Setup Script
+1. Install dependencies locally:
+   ```bash
+   pip install requests pynacl
+   ```
+2. Set your GitHub token (with `repo` scope to write workflows/secrets) and the fine-grained PAT in environment variables:
+   ```powershell
+   $env:GH_TOKEN = "your_admin_pat"
+   $env:PROFILE_PAT_VALUE = "your_profile_pat"
+   python scripts/add_notify_to_all_repos.py --dry-run
+   python scripts/add_notify_to_all_repos.py
+   ```
+3. Review the printed plan and type `YES` to apply.
+
+## 3. Add `ANTHROPIC_API_KEY` to the Profile Repository
+
+1. Open `AyushPatel9165/AyushPatel9165` on GitHub.
+2. Go to **Settings → Secrets and variables → Actions → New repository secret**:
    - **Name:** `ANTHROPIC_API_KEY`
-   - **Secret:** your Anthropic API key from `console.anthropic.com`
-4. *(Optional)* Under **Variables**, add `ANTHROPIC_MODEL` (defaults to `claude-3-5-haiku-latest`).
-5. Under **Settings → Actions → General → Workflow permissions**, select **Read and write permissions** and save.
+   - **Secret:** your Anthropic API key from `console.anthropic.com`.
+3. *(Optional)* Under **Variables**, add `ANTHROPIC_MODEL` (defaults to `claude-3-5-haiku-latest`).
 
-## 2. Tag Repositories & Trigger Updates
+## 4. Set Actions Workflow Permissions
 
-- Add the **`portfolio`** topic to any public repository you want shown in `README.md`.
-- Repositories that already contain `ARCHITECTURE.md`, `docs/architecture.md`, or `architecture.png`/`svg` skip the AI call automatically.
-- Updates run:
-  - Every **15 minutes** (`schedule`)
-  - On **`repository_dispatch`** (`repo-pushed`) if another repo notifies this profile repo on push
-  - Manually via **Actions → Update README Projects → Run workflow**
+1. In `AyushPatel9165/AyushPatel9165`, open **Settings → Actions → General**.
+2. Under **Workflow permissions**, select **Read and write permissions** and click **Save**.
 
-## 3. Cost Estimation
+## 5. Hide Practice Repos & Create a Template Repository
 
-- Each repository's context is capped at ~30 KB (key configs + up to 8 source files), and responses are capped at 1,200 output tokens.
-- Results are **cached by the latest commit SHA** in `generated/<repo>/meta.json`, so unchanged repositories make **0** Anthropic API calls on scheduled runs.
-- Using `claude-3-5-haiku-latest`, generating or refreshing a single changed repository typically costs well under **$0.01–$0.03**.
+- **Hide a repo from the portfolio:** Open the repository on GitHub → click the gear icon next to **About** → add the topic **`no-portfolio`**.
+- **Template repository for new projects:** Create a GitHub repository, check **Template repository** in its Settings, and include `.github/workflows/notify-profile.yml` so every new project created from it already notifies your profile on push.
 
-## 4. Security Notes
+## 6. Cost & Security Notes
 
-- `.env`, keys, secrets, and lock files are never read by `generate_architecture.py`, and private repositories are skipped.
-- Never commit API keys or paste them into workflow logs.
+- Context is capped at ~30 KB per repository and cached by commit SHA in `generated/<repo>/meta.json`, so unchanged repos make **0** Anthropic API calls.
+- `.env`, keys, secrets, and lock files are never read, and private repositories are skipped.

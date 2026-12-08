@@ -7,7 +7,7 @@ import requests
 
 GITHUB_USER = "AyushPatel9165"
 PROFILE_REPO = "AyushPatel9165"
-REQUIRED_TOPIC = "portfolio"
+EXCLUDED_TOPIC = "no-portfolio"
 MAX_PROJECTS = 8
 MAX_BYTES_TOTAL = 30000
 MAX_SOURCE_FILES = 8
@@ -91,7 +91,7 @@ def fetch_portfolio_repos(headers):
         if repo.get("name", "").lower() == PROFILE_REPO.lower():
             continue
         topics = [t.lower() for t in (repo.get("topics") or [])]
-        if REQUIRED_TOPIC.lower() not in topics:
+        if EXCLUDED_TOPIC in topics:
             continue
         filtered.append(repo)
 
