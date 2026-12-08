@@ -65,6 +65,7 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 
 ## Featured Projects
 
+<!-- PROJECTS:START -->
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **Fraud Detection Data Lakehouse Pipeline** | Enterprise-grade Medallion Architecture (Bronze, Silver, Gold) processing transaction streams with Delta Lake ACID guarantees and Structured Streaming | PySpark, Databricks, Delta Lake, SQL | [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
@@ -73,6 +74,7 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 | **Interactive Developer Portfolio** | Dark-themed developer portfolio with typewriter hero, Matter.js physics tech spheres and responsive glassmorphism | React, Vite, Tailwind CSS, Framer Motion | [Live Demo](https://ayush-dev-portfolio-psi.vercel.app/) · [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
 | **FlashFix** | AI-powered doorstep appliance repair platform | Expo, Supabase, Gemini, Next.js | [GitHub](https://github.com/AyushPatel9165/fixora) |
 | **Weather-Temperature-Prediction** | Deep learning system for next-day temperature prediction using MLP, CNN, and RNN/LSTM architectures | Python, TensorFlow, Keras, Scikit-Learn | [GitHub](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) |
+<!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
 
@@ -83,6 +85,9 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
   <br/>
   <sub><em>Illustration of the Bronze → Silver → Gold Medallion approach used across data engineering workflows.</em></sub>
 </div>
+
+<!-- ARCHITECTURE:START -->
+<!-- ARCHITECTURE:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
 
