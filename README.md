@@ -68,12 +68,14 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 <!-- PROJECTS:START -->
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Fraud Detection Data Lakehouse Pipeline** | Enterprise-grade Medallion Architecture (Bronze, Silver, Gold) processing transaction streams with Delta Lake ACID guarantees and Structured Streaming | PySpark, Databricks, Delta Lake, SQL | [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
-| **E-Commerce Cloud ETL & Analytics Engine** | End-to-end automated ETL pipeline collecting multi-channel e-commerce events using containerized Apache Airflow DAGs into Snowflake dimensional models | Python, Snowflake, Apache Airflow, Docker | [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
-| **AIML Predictive Analytics & BI Intelligence** | Exploratory data analysis scripts, outlier detection automation and predictive Scikit-Learn classifiers with interactive Power BI dashboards | Python, Scikit-Learn, Pandas, Power BI | [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
-| **Interactive Developer Portfolio** | Dark-themed developer portfolio with typewriter hero, Matter.js physics tech spheres and responsive glassmorphism | React, Vite, Tailwind CSS, Framer Motion | [Live Demo](https://ayush-dev-portfolio-psi.vercel.app/) · [Repositories](https://github.com/AyushPatel9165?tab=repositories) |
-| **FlashFix** | AI-powered doorstep appliance repair platform | Expo, Supabase, Gemini, Next.js | [GitHub](https://github.com/AyushPatel9165/fixora) |
-| **Weather-Temperature-Prediction** | Deep learning system for next-day temperature prediction using MLP, CNN, and RNN/LSTM architectures | Python, TensorFlow, Keras, Scikit-Learn | [GitHub](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) |
+| **safar-ai** | AI agent that searches and books flights, hotels, trains and buses from a single prompt | - | [Repository](https://github.com/AyushPatel9165/safar-ai) |
+| **rag-support-system** | - | Python | [Repository](https://github.com/AyushPatel9165/rag-support-system) |
+| **Instacart-AWS-Snowflake-Dbt-Pipeline** | End-to-end E-Commerce Data Pipeline (1.5M+ rows) using Python, AWS (S3, Glue, Lambda, SNS, CloudWatch), Snowflake, dbt, Medallion Architecture & GitHub Actions CI/CD | Python | [Repository](https://github.com/AyushPatel9165/Instacart-AWS-Snowflake-Dbt-Pipeline) |
+| **AI-News-Summarizer-Headline-Generator** | - | Python | [Repository](https://github.com/AyushPatel9165/AI-News-Summarizer-Headline-Generator) |
+| **Weather-Temperature-Prediction** | - | Jupyter Notebook | [Repository](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) |
+| **Attendance-Management-System** | - | Python | [Repository](https://github.com/AyushPatel9165/Attendance-Management-System) |
+| **ai-study-assistant** | - | Python | [Repository](https://github.com/AyushPatel9165/ai-study-assistant) |
+| **Employee-Management-Attendance-System** | A Python Django-based HRMS application with PostgreSQL integration and REST APIs for employee, department, attendance, and leave management. | Python | [Repository](https://github.com/AyushPatel9165/Employee-Management-Attendance-System) |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
@@ -87,6 +89,47 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 </div>
 
 <!-- ARCHITECTURE:START -->
+### rag-support-system Architecture
+
+#### System Architecture
+
+##### Overview
+
+The active application lives in `app/` with a Streamlit frontend in `ui.py` and an offline benchmark in `eval.py`. (`src/` is legacy and kept only for backward compatibility with older tests.)
+
+```mermaid
+flowchart LR
+    U[Streamlit UI<br/>ui.py] -->|POST /resolve| API[FastAPI<br/>app/main.py]
+    API --> SEC[Sanitize & PII Mask<br/>app/security.py]
+    SEC --> ANA[Analyze Complaint<br/>LLM + TicketAnalysis]
+    ANA --> RET[HybridRetriever<br/>app/retriever.py]
+    RET -->|Dense Cosine| CHROMA[(ChromaDB<br/>chroma_db_app)]
+    RET -->|Lexical BM25Okapi| CSV[(data/resolved_tickets.csv)]
+    RET -->|Top-K >= 0.40| GEN[Grounded Generation<br/>OpenAI-compatible LLM]
+    RET -->|Score < 0.40 or empty| ESC[Escalate to Human]
+```
+
+##### Components
+
+| Module | Responsibility |
+| :--- | :--- |
+| `app/config.py` | Loads `AppSettings` from environment variables via `python-dotenv` (`similarity_threshold=0.40`, `hybrid_alpha=0.70`, `top_k=4`, `max_complaint_length=4000`). |
+| `app/ingest.py` | `load_kb_rows()`, idempotent `ingest_kb()` into ChromaDB (`hnsw:space=cosine`), and `append_and_index_ticket()` for live `POST /tickets` updates. |
+| `app/retriever.py` | `HybridRetriever` combining ChromaDB dense cosine similarity (`1 - distance`) and pure-Python `BM25Index` normalized to `[0, 1]`. |
+| `app/pipeline.py` | `SupportPipeline`: `analyze()` -> `retrieve()` -> `generate_solution()`, with Pydantic schema validation and rule fallbacks. |
+| `app/security.py` | `sanitize_input()` (empty/length checks), `mask_pii()` (email, phone, 13–19 digit card redaction), and `escape_prompt_delimiters()`. |
+| `app/main.py` | FastAPI lifespan initialization, CORS middleware, `/health`, `/ingest`, `/tickets`, and `/resolve`. |
+| `ui.py` | Streamlit interface calling `/health` and `/resolve` with `top_k` and optional `category` filtering. |
+
+##### Hybrid Scoring & Escalation
+
+- **Hybrid score:** `alpha * dense_score + (1 - alpha) * bm25_score` (`alpha = 0.70` default).
+- **Thresholding:** Candidates with `hybrid_score < similarity_threshold` (`0.40`) are filtered out. If no tickets remain, `escalate=True` and `confidence="low"` are returned without calling the generation LLM.
+- **Confidence tiers (`_derive_confidence`):**
+  - `high`: top hybrid score `>= 0.65`
+  - `medium`: top hybrid score `>= similarity_threshold` (`0.40`)
+  - `low`: empty results or below threshold
+- **Category & Priority:** Produced by the LLM in `SupportPipeline.analyze()` (`_ANALYZE_PROMPT`, validated by `TicketAnalysis`), with `.capitalize()` normalization on `priority` and a rule fallback (`category="General"`, `priority="Medium"`) if the LLM call or JSON parse fails.
 <!-- ARCHITECTURE:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
