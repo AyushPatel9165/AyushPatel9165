@@ -68,7 +68,7 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 <!-- PROJECTS:START -->
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **safar-ai** | AI agent that searches and books flights, hotels, trains and buses from a single prompt | - | [Repository](https://github.com/AyushPatel9165/safar-ai) |
+| **safar-ai** | AI agent that searches and books flights, hotels, trains and buses from a single prompt | TypeScript | [Repository](https://github.com/AyushPatel9165/safar-ai) |
 | **rag-support-system** | - | Python | [Repository](https://github.com/AyushPatel9165/rag-support-system) |
 | **Instacart-AWS-Snowflake-Dbt-Pipeline** | End-to-end E-Commerce Data Pipeline (1.5M+ rows) using Python, AWS (S3, Glue, Lambda, SNS, CloudWatch), Snowflake, dbt, Medallion Architecture & GitHub Actions CI/CD | Python | [Repository](https://github.com/AyushPatel9165/Instacart-AWS-Snowflake-Dbt-Pipeline) |
 | **AI-News-Summarizer-Headline-Generator** | - | Python | [Repository](https://github.com/AyushPatel9165/AI-News-Summarizer-Headline-Generator) |
