@@ -68,6 +68,7 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 <!-- PROJECTS:START -->
 | Project | What it is | Stack | Links |
 |---|---|---|---|
+| **PixelPilot-AI** | Autonomous AI platform that transforms websites, screenshots and Figma designs into editable designs and functional applications. | TypeScript | [Repository](https://github.com/AyushPatel9165/PixelPilot-AI) |
 | **CostIntel-AI** | AI-powered project cost estimation, vendor intelligence, and quotation analysis platform. | Python | [Repository](https://github.com/AyushPatel9165/CostIntel-AI) |
 | **safar-ai** | AI agent that searches and books flights, hotels, trains and buses from a single prompt | Python | [Repository](https://github.com/AyushPatel9165/safar-ai) |
 | **rag-support-system** | - | Python | [Repository](https://github.com/AyushPatel9165/rag-support-system) |
@@ -75,7 +76,6 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 | **AI-News-Summarizer-Headline-Generator** | - | Python | [Repository](https://github.com/AyushPatel9165/AI-News-Summarizer-Headline-Generator) |
 | **Weather-Temperature-Prediction** | - | Jupyter Notebook | [Repository](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) |
 | **Attendance-Management-System** | - | Python | [Repository](https://github.com/AyushPatel9165/Attendance-Management-System) |
-| **ai-study-assistant** | - | Python | [Repository](https://github.com/AyushPatel9165/ai-study-assistant) |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
