@@ -68,7 +68,6 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 <!-- PROJECTS:START -->
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **PixelPilot-AI** | Autonomous AI platform that transforms websites, screenshots and Figma designs into editable designs and functional applications. | Python | [Repository](https://github.com/AyushPatel9165/PixelPilot-AI) |
 | **enterprise-incident-response** | - | Python | [Repository](https://github.com/AyushPatel9165/enterprise-incident-response) |
 | **production-grade-ai-support** | Production-grade AI support copilot with hybrid RAG, tool calling, evaluation, and deployment. | Python | [Repository](https://github.com/AyushPatel9165/production-grade-ai-support) |
 | **CostIntel-AI** | AI-powered project cost estimation, vendor intelligence, and quotation analysis platform. | Python | [Repository](https://github.com/AyushPatel9165/CostIntel-AI) |
@@ -76,6 +75,7 @@ Hello! I'm **Ayush Patel** *(he/him)*, a **Data Engineer, Data Science, AI/ML an
 | **rag-support-system** | - | Python | [Repository](https://github.com/AyushPatel9165/rag-support-system) |
 | **Instacart-AWS-Snowflake-Dbt-Pipeline** | End-to-end E-Commerce Data Pipeline (1.5M+ rows) using Python, AWS (S3, Glue, Lambda, SNS, CloudWatch), Snowflake, dbt, Medallion Architecture & GitHub Actions CI/CD | Python | [Repository](https://github.com/AyushPatel9165/Instacart-AWS-Snowflake-Dbt-Pipeline) |
 | **AI-News-Summarizer-Headline-Generator** | - | Python | [Repository](https://github.com/AyushPatel9165/AI-News-Summarizer-Headline-Generator) |
+| **Weather-Temperature-Prediction** | - | Jupyter Notebook | [Repository](https://github.com/AyushPatel9165/Weather-Temperature-Prediction) |
 <!-- PROJECTS:END -->
 
 <p align="center"><img src="assets/divider.svg" alt="Animated section divider" width="100%" /></p>
